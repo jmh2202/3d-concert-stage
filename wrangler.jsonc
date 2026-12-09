@@ -6,5 +6,11 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "STAGE_KV",
+      "id": "e9a7852638ea4d1487e3f219a19849e5"
+    }
+  ]
 }
